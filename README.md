@@ -30,6 +30,10 @@ Read the complete [assessment brief](docs/ASSESSMENT_BRIEF.md) before starting.
 Submission expectations are summarized in the
 [submission guide](docs/SUBMISSION_GUIDE.md).
 
+The final submission must be pushed to a feature branch and delivered through a
+pull request. It must also include a short screen recording showing the exact
+submitted version running locally.
+
 ## Questions and clarifications
 
 If any requirement is unclear, open a
