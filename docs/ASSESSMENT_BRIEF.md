@@ -7,11 +7,6 @@ This repository is intentionally small and incomplete. It was created solely
 for a technical assessment and contains no production code, customer data,
 credentials, infrastructure details, or material from another product.
 
-## Time box
-
-Spend no more than 10-12 hours. A smaller, correct implementation with clearly
-documented tradeoffs is preferable to a large unfinished implementation.
-
 ## Before starting
 
 1. Create a feature branch.
@@ -22,6 +17,11 @@ documented tradeoffs is preferable to a large unfinished implementation.
 6. Run the backend tests from `backend`.
 7. In `frontend`, copy `.env.example` to `.env`, install the Node.js
    dependencies, and start the Vite development server.
+
+If a requirement needs clarification, create a GitHub Issue using the
+**Assessment question** form. Use one issue per question, link it to the
+relevant section of this brief, and include the assumption you would make if
+the question remained unanswered.
 
 You may add maintained dependencies when justified in the pull request.
 
@@ -281,11 +281,54 @@ Submit a pull request containing:
 - concise setup instructions;
 - assumptions and known limitations;
 - exact verification commands;
+- a link to the required local demonstration recording;
+- the exact commit SHA demonstrated in the recording;
 - disclosure of any AI assistance.
 
 Do not deploy the project or use real credentials or personal/customer data.
 You must be able to explain and modify every submitted line during a follow-up
 technical interview.
+
+## Local demonstration recording
+
+Provide a single 10-15 minute screen recording of the completed submission
+running on your own computer.
+
+The recording must show:
+
+1. The repository branch and exact commit using `git status` and
+   `git rev-parse HEAD`.
+2. The local database and application services starting successfully.
+3. The backend automated tests passing.
+4. The frontend automated tests and production build passing.
+5. The application opened in a browser from the local development environment.
+6. Sign-in and session restoration.
+7. Parcel list, search, filtering, pagination, and detail behavior.
+8. Role differences between a member and an organization administrator.
+9. Parcel creation by an authorized user.
+10. Event timeline rendering and the development warehouse simulator.
+11. A repeated event request being handled as an idempotent retry.
+12. At least one validation, forbidden, empty, and API-error state.
+13. Responsive behavior at a narrow mobile viewport.
+14. A brief explanation of the project structure and the most important
+    security and concurrency decisions.
+
+The recording should demonstrate the same commit submitted in the pull request.
+If changes are made after recording, push them and record the affected section
+again.
+
+Before recording:
+
+- close unrelated applications and browser tabs;
+- disable or hide personal notifications;
+- use only fictional assessment data;
+- ensure no passwords, API keys, bearer tokens, `.env` values, or personal
+  information are visible;
+- do not display material belonging to an employer, customer, or another
+  private project.
+
+Upload the recording to a service that reviewers can access and add the link to
+the pull request description. Do not commit a large video file to Git.
 
 ## What we are evaluating
 

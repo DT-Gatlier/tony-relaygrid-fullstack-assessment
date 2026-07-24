@@ -23,12 +23,27 @@ The candidate will complete an end-to-end parcel operations application:
 6. Document design decisions, limitations, deployment considerations, and the
    frontend/backend contract.
 
-The expected time box is **10-12 hours**. We prefer a smaller, reliable solution
-with clear tradeoffs over a large unfinished submission.
+We prefer a smaller, reliable solution with clear tradeoffs over a large
+unfinished submission.
 
 Read the complete [assessment brief](docs/ASSESSMENT_BRIEF.md) before starting.
 Submission expectations are summarized in the
 [submission guide](docs/SUBMISSION_GUIDE.md).
+
+The final submission must be pushed to a feature branch and delivered through a
+pull request. It must also include a short screen recording showing the exact
+submitted version running locally.
+
+## Questions and clarifications
+
+If any requirement is unclear, open a
+[GitHub Issue](https://github.com/DT-Gatlier/tony-relaygrid-fullstack-assessment/issues/new/choose)
+using the **Assessment question** form.
+
+Use one issue per question. Reference the relevant section of the brief,
+explain what is unclear, and state the assumption you would otherwise make.
+Do not include credentials, personal information, or material from another
+project in an issue.
 
 ## Starter structure
 

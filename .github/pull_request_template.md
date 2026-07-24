@@ -18,6 +18,15 @@ Explain how duplicate simultaneous event requests are handled.
 
 List the commands run and their results.
 
+## Local demonstration
+
+- Final commit SHA:
+- Screen recording link:
+
+Confirm that the recording shows this exact commit running locally, including
+the required tests, build, user flows, responsive view, and technical
+walkthrough.
+
 ## Assumptions and limitations
 
 Describe any incomplete work, shortcuts, or changes you would make before a

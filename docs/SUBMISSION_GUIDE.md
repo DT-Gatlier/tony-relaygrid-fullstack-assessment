@@ -2,7 +2,11 @@
 
 ## Delivery
 
-Create a feature branch and open a pull request into `main`.
+Fork the repository if you do not have write access. Create a feature branch
+from `main`, commit your work in logical steps, and push the branch to GitHub.
+Open a pull request into this repository's `main` branch.
+
+Do not push directly to `main`.
 
 The pull request should contain:
 
@@ -12,6 +16,9 @@ The pull request should contain:
 - backend and frontend automated tests;
 - `docs/frontend-handover.md`;
 - any additional architecture notes that help explain the solution.
+
+Before requesting review, push every intended change and confirm that the pull
+request shows the final commit you tested.
 
 ## Pull request description
 
@@ -26,6 +33,9 @@ Include:
 - expected performance bottlenecks;
 - what you would improve before production use;
 - any tools or external assistance used.
+- the exact final commit SHA;
+- a reviewer-accessible link to the required 10-15 minute local demonstration
+  recording described in the assessment brief.
 
 ## Verification checklist
 
@@ -50,6 +60,18 @@ Also verify:
 - the interface is usable by keyboard;
 - loading, empty, error, forbidden, and not-found states are visible and clear;
 - the layout works at desktop and narrow mobile widths.
+- `git status` is clean and the demonstrated commit is pushed to the pull
+  request branch.
+
+## Recording submission
+
+Run the project and all verification commands on your own computer. Record the
+required workflow listed in the assessment brief, then place the recording link
+and demonstrated commit SHA in the pull request description.
+
+Do not commit the video file to the repository. Do not expose credentials,
+tokens, environment values, personal notifications, or unrelated private
+material in the recording.
 
 ## Follow-up discussion
 
