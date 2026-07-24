@@ -30,6 +30,17 @@ Read the complete [assessment brief](docs/ASSESSMENT_BRIEF.md) before starting.
 Submission expectations are summarized in the
 [submission guide](docs/SUBMISSION_GUIDE.md).
 
+## Questions and clarifications
+
+If any requirement is unclear, open a
+[GitHub Issue](https://github.com/DT-Gatlier/tony-relaygrid-fullstack-assessment/issues/new/choose)
+using the **Assessment question** form.
+
+Use one issue per question. Reference the relevant section of the brief,
+explain what is unclear, and state the assumption you would otherwise make.
+Do not include credentials, personal information, or material from another
+project in an issue.
+
 ## Starter structure
 
 ```text

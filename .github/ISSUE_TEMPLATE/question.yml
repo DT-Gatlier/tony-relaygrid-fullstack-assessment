@@ -1,0 +1,55 @@
+name: Assessment question
+description: Ask for clarification about one requirement in the assessment.
+title: "[Question]: "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for one focused assessment question. Do not include
+        credentials, personal information, or material from another project.
+
+  - type: input
+    id: brief_section
+    attributes:
+      label: Assessment section
+      description: Which heading or requirement does this question relate to?
+      placeholder: "Example: Concurrent-safe event ingestion"
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: Explain exactly what needs clarification.
+      placeholder: "Describe the point that is unclear."
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted_interpretation
+    attributes:
+      label: Current interpretation
+      description: Explain how you currently understand the requirement.
+      placeholder: "My current interpretation is..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_assumption
+    attributes:
+      label: Proposed assumption
+      description: What reasonable assumption would you use if no clarification were available?
+      placeholder: "Unless advised otherwise, I would..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: This issue contains no credentials, personal data, or confidential project information.
+          required: true

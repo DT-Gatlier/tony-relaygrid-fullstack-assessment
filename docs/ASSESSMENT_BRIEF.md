@@ -23,6 +23,11 @@ documented tradeoffs is preferable to a large unfinished implementation.
 7. In `frontend`, copy `.env.example` to `.env`, install the Node.js
    dependencies, and start the Vite development server.
 
+If a requirement needs clarification, create a GitHub Issue using the
+**Assessment question** form. Use one issue per question, link it to the
+relevant section of this brief, and include the assumption you would make if
+the question remained unanswered.
+
 You may add maintained dependencies when justified in the pull request.
 
 ## Scenario
